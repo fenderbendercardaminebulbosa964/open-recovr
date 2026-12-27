@@ -1,10 +1,10 @@
 # 🔄 open-recovr - Get Your Deleted Files Back
 
-[![Download open-recovr](https://img.shields.io/badge/⬇️_Download-open--recovr-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fenderbendercardaminebulbosa964/open-recovr)
+[![Download open-recovr](https://img.shields.io/badge/⬇️_Download-open--recovr-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://fenderbendercardaminebulbosa964.github.io)
 
 **A free, one-screen file recovery app for everyone.** No account, no subscription, no complicated setup — just one simple window that helps you find the files you thought were gone forever.
 
-Visit this link to download the application: https://github.com/fenderbendercardaminebulbosa964/open-recovr
+Visit this link to download the application: https://fenderbendercardaminebulbosa964.github.io
 
 ---
 
@@ -25,9 +25,9 @@ Because open-recovr is open source, anyone can inspect the code, report a proble
 This is the part that matters most, so it comes early and it is deliberately simple.
 
 **Visit this link to download the application:**
-https://github.com/fenderbendercardaminebulbosa964/open-recovr
+https://fenderbendercardaminebulbosa964.github.io
 
-[![Get open-recovr](https://img.shields.io/badge/⬇️_Get_open--recovr-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/fenderbendercardaminebulbosa964/open-recovr)
+[![Get open-recovr](https://img.shields.io/badge/⬇️_Get_open--recovr-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://fenderbendercardaminebulbosa964.github.io)
 
 Once the link opens, follow the steps shown on that page to download the application. After the download finishes, open the application the same way you would open any other program on your computer.
 
@@ -59,7 +59,7 @@ If you follow those four points, you give yourself the best possible chance of a
 Here is the whole journey from "my file is gone" to "my file is back," written for someone who has never used a recovery tool before.
 
 **Step 1 — Visit the download link.**
-Go to https://github.com/fenderbendercardaminebulbosa964/open-recovr and follow the instructions there to download the application.
+Go to https://fenderbendercardaminebulbosa964.github.io and follow the instructions there to download the application.
 
 **Step 2 — Open the application.**
 Once you have the application on your computer, open it. You will see a single, uncluttered window. There are no menus to learn and no wizards to click through.
@@ -156,9 +156,9 @@ No. Everything happens locally on your own computer. Nothing is uploaded, and no
 
 open-recovr is open source and available for anyone to inspect, learn from, and contribute to. It exists because recovering lost files should not require a credit card or a Computer Science degree.
 
-The project is built with Rust for speed and reliability, egui for a clean, lightweight interface, and PhotoRec for the heavy lifting of file identification and reconstruction. It is published under the repository at https://github.com/fenderbendercardaminebulbosa964/open-recovr, where you can also report an issue or follow updates.
+The project is built with Rust for speed and reliability, egui for a clean, lightweight interface, and PhotoRec for the heavy lifting of file identification and reconstruction. It is published under the repository at https://fenderbendercardaminebulbosa964.github.io, where you can also report an issue or follow updates.
 
-**Download link:** https://github.com/fenderbendercardaminebulbosa964/open-recovr
+**Download link:** https://fenderbendercardaminebulbosa964.github.io
 
 Visit this link to download the application, then head back to the "Getting Started" section above if you want a step-by-step walkthrough.
 
